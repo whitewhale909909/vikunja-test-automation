@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Vikunja test stand: task attachments (bind mount)
+files/
+
+# PyCharm project settings
+.idea/
